@@ -4,7 +4,7 @@
 
 QuantDesk is an investment research terminal with precise paper portfolios, transparent daily price provenance, benchmark comparisons and a fee-aware rebalancing simulator. Every holding, chart and report is backed by a PostgreSQL ledger.
 
-**Status:** built and tested locally. Public deployment is intentionally deferred. There is no hosted demo URL yet. The homepage opens a working, isolated demo immediately after local setup.
+[Live demo](https://quantdesk-bay.vercel.app) · The homepage opens a working, isolated demo immediately after local setup.
 
 ![Portfolio terminal](public/screenshots/desktop-portfolio.png)
 
@@ -126,8 +126,6 @@ Local verification on **2026-11-22**: frozen dependency install, types, lint, pr
 GitHub Actions repeats verification with its own PostgreSQL service and uploads browser evidence. Hosted CI results must be checked separately; local success is not a hosted-CI claim. Dependency auditing is a separate, unsuppressed job.
 
 ## Deployment preparation — Vercel
-
-Deployment is **on hold at the owner’s direction**. No managed database, cloud services or public demo have been provisioned.
 
 Before a public release:
 
