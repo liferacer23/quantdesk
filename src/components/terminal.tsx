@@ -340,7 +340,11 @@ export function Terminal({ initial, view }: { initial: Data; view: string }) {
                 </button>
               )}
               {view === 'activity' && portfolio && (
-                <a className="button" href={`/api/report?portfolio=${portfolio.id}`}>
+                <a
+                  className="button"
+                  href={`/api/report?portfolio=${portfolio.id}`}
+                  download="quantdesk-paper-report.csv"
+                >
                   <Download size={15} />
                   Export report
                 </a>
