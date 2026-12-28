@@ -1,0 +1,10 @@
+**
+!package.json
+!public/
+!src/
+!pnpm-lock.yaml
+!prisma/
+!scripts/
+!tsconfig.json
+!next.config.ts
+!next-env.d.ts

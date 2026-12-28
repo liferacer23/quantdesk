@@ -1,5 +1,16 @@
 name: quantdesk
 services:
+  app:
+    profiles: [app]
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://quantdesk:quantdesk_local@postgres:5432/quantdesk?schema=public
+      APP_URL: http://127.0.0.1:3205
+    ports:
+      - '127.0.0.1:3205:3000'
   postgres:
     image: postgres:16-alpine
     environment:

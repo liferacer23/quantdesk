@@ -15,6 +15,16 @@ QuantDesk is an investment research terminal with precise paper portfolios, tran
 
 </details>
 
+## Run with Docker
+
+From the repository root, run
+
+```sh
+docker compose up --build app
+```
+
+Open [http://127.0.0.1:3205](http://127.0.0.1:3205). Compose waits for PostgreSQL and applies migrations before starting Next.js. The database uses a named volume. Stop both services with `docker compose down`.
+
 ## Product workflows
 
 - Separate paper portfolios, virtual deposits/withdrawals, fractional buys/sells, fees, average cost basis and realized/unrealized P&L.
